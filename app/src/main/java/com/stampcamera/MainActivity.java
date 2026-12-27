@@ -19,6 +19,7 @@ import android.view.View;
 import android.widget.*;
 import androidx.activity.ComponentActivity;
 import androidx.camera.core.*;
+import androidx.camera.core.Camera;
 import androidx.camera.lifecycle.ProcessCameraProvider;
 import androidx.camera.view.PreviewView;
 import androidx.core.content.ContextCompat;
